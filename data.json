@@ -1,0 +1,331 @@
+{
+ "hero": "Got Questions? We've got answers...",
+ "categories": [
+  {
+   "slug": "subscriptions",
+   "name": "Subscriptions",
+   "count": "2 articles",
+   "img": "https://app.commslayer.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDkzMTY2NDgsInB1ciI6ImJsb2JfaWQifX0=--f7aea98a0d0ee79735883d131a101eae81a9bdb7/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpbGwiOlsxMjAwLDY3NV0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--89a328f3eab4c42618991b89a28f7d4ff7f664a0/subscriptions.png",
+   "articles": [
+    "1767014787-subscription-policy-cancellation-refund-eligibility",
+    "1777092870-when-am-i-billed"
+   ]
+  },
+  {
+   "slug": "return-and-exchange",
+   "name": "Return and Exchange",
+   "count": "4 articles",
+   "img": "https://app.commslayer.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDg1NDY1NjksInB1ciI6ImJsb2JfaWQifX0=--f0ec157842e93ee405dab8f4ab6dcc4fef147e1a/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpbGwiOlsxMjAwLDY3NV0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--89a328f3eab4c42618991b89a28f7d4ff7f664a0/return-exchange.png",
+   "articles": [
+    "1777093362-how-do-refunds-returns-and-replacements-work",
+    "1767014489-return-instructions",
+    "1777093351-my-order-arrived-damaged-or-wrong-what-do-i-do",
+    "1767014385-dissatisfaction-with-a-product-used-items"
+   ]
+  },
+  {
+   "slug": "orders-shipping",
+   "name": "Orders & Shipping",
+   "count": "5 articles",
+   "img": "https://app.commslayer.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDkzMTczNTksInB1ciI6ImJsb2JfaWQifX0=--e394e967d652792105df3b6d072317d97aa8dceb/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpbGwiOlsxMjAwLDY3NV0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--89a328f3eab4c42618991b89a28f7d4ff7f664a0/track-orders.png",
+   "articles": [
+    "1777092404-can-i-cancel-or-change-my-order",
+    "1777091923-what-do-i-do-if-my-order-is-missing",
+    "1777092407-do-you-ship-internationally",
+    "1777093816-where-is-your-tea-sourced-from",
+    "1777091944-where-s-my-order"
+   ]
+  },
+  {
+   "slug": "disputes",
+   "name": "Disputes",
+   "count": "7 articles",
+   "img": "https://app.commslayer.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NTI1NTcyNzQsInB1ciI6ImJsb2JfaWQifX0=--3cd37ff10694533bd092b4af3ee8ad27af8e0c25/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpbGwiOlsxMjAwLDY3NV0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--89a328f3eab4c42618991b89a28f7d4ff7f664a0/disputes.png",
+   "articles": [
+    "1793010941-i-don-t-recognize-a-charge-from-pi_pi-tea",
+    "1793011128-i-think-my-card-was-used-without-my-permission",
+    "1793011163-should-i-contact-pi_pi-tea-or-my-bank-first",
+    "1793011192-i-was-charged-twice-or-charged-the-wrong-amount",
+    "1793011214-5-i-ve-already-opened-a-dispute-or-chargeback-with-my-bank",
+    "1793011237-6-i-disagree-with-how-my-request-was-resolved",
+    "1793011260-my-bank-dispute-was-closed-can-pi_pi-tea-still-help"
+   ]
+  },
+  {
+   "slug": "frequently-asked-questions",
+   "name": "Frequently Asked Questions",
+   "count": "4 articles",
+   "img": "https://app.commslayer.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6NDg1NDY0ODQsInB1ciI6ImJsb2JfaWQifX0=--8e4b88eb5372b16ee753bc0b55c1df8e96a360e5/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpbGwiOlsxMjAwLDY3NV0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--89a328f3eab4c42618991b89a28f7d4ff7f664a0/faq.png",
+   "articles": [
+    "1792767833-what-is-pi_pi-tea",
+    "1792767885-what-types-of-tea-do-you-offer",
+    "1792767973-does-pi_pi-tea-have-caffeine",
+    "1792768028-how-do-i-prepare-my-tea"
+   ]
+  }
+ ],
+ "popular": [
+  {
+   "href": "/apps/help/articles/1767014787-subscription-policy-cancellation-refund-eligibility",
+   "title": "How do I cancel, pause, or change my subscription?",
+   "badge": "Subscriptions"
+  },
+  {
+   "href": "/apps/help/articles/1767014489-return-instructions",
+   "title": "How do I return an unopened item?",
+   "badge": "Return and Exchange"
+  },
+  {
+   "href": "/apps/help/articles/1777092404-can-i-cancel-or-change-my-order",
+   "title": "Can I cancel or change my order?",
+   "badge": "Orders & Shipping"
+  },
+  {
+   "href": "/apps/help/articles/1777091944-where-s-my-order",
+   "title": "Where's my order?",
+   "badge": "Orders & Shipping"
+  },
+  {
+   "href": "/apps/help/articles/1777092870-when-am-i-billed",
+   "title": "When am I billed?",
+   "badge": "Subscriptions"
+  },
+  {
+   "href": "/apps/help/articles/1777093362-how-do-refunds-returns-and-replacements-work",
+   "title": "How do refunds, returns, and replacements work?",
+   "badge": "Return and Exchange"
+  },
+  {
+   "href": "/apps/help/articles/1767014385-dissatisfaction-with-a-product-used-items",
+   "title": "Not enjoying your tea?",
+   "badge": "Return and Exchange"
+  },
+  {
+   "href": "/apps/help/articles/1777091923-what-do-i-do-if-my-order-is-missing",
+   "title": "What do I do if my order is missing?",
+   "badge": "Orders & Shipping"
+  }
+ ],
+ "articles": {
+  "1767014787-subscription-policy-cancellation-refund-eligibility": {
+   "slug": "1767014787-subscription-policy-cancellation-refund-eligibility",
+   "href": "/apps/help/articles/1767014787-subscription-policy-cancellation-refund-eligibility",
+   "title": "How do I cancel, pause, or change my subscription?",
+   "category": "subscriptions",
+   "h1": "How do I cancel, pause, or change my subscription?",
+   "updated_iso": "2026-09-23T12:57:22Z",
+   "meta": "Updated Sep 23, 2026 · 2 min read",
+   "body_html": "<p>You can cancel, pause, skip a delivery, or make changes to your subscription by contacting our support team at <a href=\"mailto:support@pipitea.com\">support@pipitea.com</a>. Until our self-serve subscription portal is available, our team will manage subscription changes for you.</p>\n<p>Email <a href=\"mailto:support@pipitea.com\">support@pipitea.com</a> with your order number and the change you'd like to make, such as canceling, pausing, skipping a shipment, changing quantity or frequency, switching teas, or updating your delivery address.</p>\n<p><strong>Cancellations</strong></p>\n<p>You can cancel your subscription before your next scheduled billing date. Once a payment has been processed or an order has entered processing or shipping, we may not be able to cancel it. If the order has already shipped and you no longer want it, please refer to our <a href=\"https://help.pipitea.com/articles/1767014489-return-instructions\"><strong>Returns &amp; Refund Policy</strong></a> for eligibility and <strong>return instructions</strong>.</p>\n<p><strong>Pausing Your Subscription</strong></p>\n<p>If you need a break from your subscription, contact our support team to request a pause. Let us know how long you'd like to pause, and we'll update your subscription accordingly.</p>\n<p><strong>Skipping a Delivery</strong></p>\n<p>If you want to remain subscribed but don't need your next shipment, contact our support team before the next billing date to request a skip. Your next shipment and billing date will be adjusted based on the subscription schedule.</p>\n<p><strong>Changes to Your Subscription</strong></p>\n<p>You can also contact us to request changes to your subscription, including quantity, delivery frequency, tea selection, or shipping address. Please contact us before the next billing date whenever possible so we have time to make the requested change.</p>\n<p>For questions about your billing schedule, see <strong>When Am I Billed?</strong></p>\n<p>Still need help? Email <a href=\"mailto:support@pipitea.com\">support@pipitea.com</a>.</p>\n"
+  },
+  "1777092870-when-am-i-billed": {
+   "slug": "1777092870-when-am-i-billed",
+   "href": "/apps/help/articles/1777092870-when-am-i-billed",
+   "title": "When am I billed?",
+   "category": "subscriptions",
+   "h1": "When am I billed?",
+   "updated_iso": "2026-04-25T04:54:30Z",
+   "meta": "Updated Apr 25, 2026 · 1 min read",
+   "body_html": "<p>You choose your billing frequency when you sign up — monthly, every 60 days, or every 90 days. Here's how billing works:</p>\n<ol>\n<li>\n<p><strong>Billing recurs from your original order date.</strong> If your first subscription order was placed on the 15th, your future charges land on the 15th of each cycle.</p>\n</li>\n<li>\n<p><strong>Your three billing intervals are:</strong></p>\n<ul>\n<li>\n<strong>Monthly</strong> — every 30 days</li>\n<li>\n<strong>Every 60 Days</strong> — every 2 months</li>\n<li>\n<strong>Every 90 Days</strong> — every 3 months</li>\n</ul>\n</li>\n<li>\n<p><strong>You'll get a reminder email before each charge.</strong> This gives you time to skip, pause, or cancel if you need to before the payment processes.</p>\n</li>\n<li>\n<p><strong>To check your next billing date</strong> or change your cycle, email <strong>support@pipitea.com</strong> with your order number. Our team will confirm your schedule and make any updates.</p>\n</li>\n</ol>\n<p>For pausing, skipping, or cancelling, see <a href=\"https://help.pipitea.com/hc/pipi-tea-help-center/articles/1767014787-subscription-policy-cancellation-refund-eligibility\">How do I cancel, pause, or change my subscription?</a>.</p>\n<p>Still need help? Email <strong>support@pipitea.com</strong>.</p>\n"
+  },
+  "1777093362-how-do-refunds-returns-and-replacements-work": {
+   "slug": "1777093362-how-do-refunds-returns-and-replacements-work",
+   "href": "/apps/help/articles/1777093362-how-do-refunds-returns-and-replacements-work",
+   "title": "How do refunds, returns, and replacements work?",
+   "category": "return-and-exchange",
+   "h1": "How do refunds, returns, and replacements work?",
+   "updated_iso": "2026-04-25T05:02:42Z",
+   "meta": "Updated Apr 25, 2026 · 1 min read",
+   "body_html": "<p>We want every customer to feel good about their purchase. Here's how returns, replacements, and refunds work at PiPi Tea — and which path applies to your situation:</p>\n<ol>\n<li>\n<p><strong>Unopened items.</strong> If your tea is still sealed in its original packaging, you can return it within 90 days for a full refund. See <a href=\"https://help.pipitea.com/hc/pipi-tea-help-center/articles/1767014489-return-instructions\">How do I return an unopened item?</a>.</p>\n</li>\n<li>\n<p><strong>Damaged, contaminated, or wrong items.</strong> If your order arrived damaged, has visible quality issues (mold, off odor, etc.), or you got the wrong product, let us know within 7 days of delivery and we'll send a replacement at no cost. See <a href=\"https://help.pipitea.com/hc/pipi-tea-help-center/articles/1777093351-my-order-arrived-damaged-or-wrong-what-do-i-do\">My order arrived damaged or wrong — what do I do?</a>.</p>\n</li>\n<li>\n<p><strong>Opened or used tea you're not enjoying.</strong> Since tea is a consumable product, opened packs aren't eligible for a refund — but we have tips that often turn things around. See <a href=\"https://help.pipitea.com/hc/pipi-tea-help-center/articles/1767014385-dissatisfaction-with-a-product-used-items\">Not enjoying your tea?</a>.</p>\n</li>\n</ol>\n<p>Still need help? Email <strong>support@pipitea.com</strong>.</p>\n"
+  },
+  "1767014489-return-instructions": {
+   "slug": "1767014489-return-instructions",
+   "href": "/apps/help/articles/1767014489-return-instructions",
+   "title": "How do I return an unopened item?",
+   "category": "return-and-exchange",
+   "h1": "How do I return an unopened item?",
+   "updated_iso": "2026-09-23T12:48:35Z",
+   "meta": "Updated Sep 23, 2026 · 1 min read",
+   "body_html": "<p>If your tea is still <strong>sealed, unopened, and unused</strong>, you may be eligible to return it for a refund within <strong>90 days of delivery</strong>. Here's how:</p>\n<p><strong>Request a Return Authorization</strong></p>\n<p>Email <a href=\"mailto:support@pipitea.com\">support@pipitea.com</a> with your order number and reason for the return. Our team will review your request and provide the return address and instructions if your return is eligible. <strong>Please do not send your return before contacting us.</strong></p>\n<p><strong>Pack Your Items</strong></p>\n<p>Pack your unopened items in their original packaging. The products must remain sealed, unused, and in resalable condition.</p>\n<p><strong>Ship Your Return</strong></p>\n<p>Ship the return at your own cost using the return address provided by our support team. Once shipped, share the tracking number with us so we can monitor the return.</p>\n<p><strong>Receive Your Refund</strong></p>\n<p>Your refund will be issued after we receive and approve the return, credited to your original payment method. Processing time may vary depending on your payment provider.</p>\n<p><strong>A Few Notes</strong></p>\n<ul>\n<li>\n<p>Original shipping fees are generally non-refundable for customer-requested returns.</p>\n</li>\n<li>\n<p>Opened or used tea is generally not eligible for a standard customer-remorse return.</p>\n</li>\n<li>\n<p>Do not send returns to an address that has not been provided by our support team.</p>\n</li>\n<li>\n<p>Damaged, defective, incorrect, or missing items may have different return or replacement options. Contact us so we can review the issue.</p>\n</li>\n</ul>\n<p>Still need help? Email <a href=\"mailto:support@pipitea.com\"><strong>support@pipitea.com</strong></a>.</p>\n"
+  },
+  "1777093351-my-order-arrived-damaged-or-wrong-what-do-i-do": {
+   "slug": "1777093351-my-order-arrived-damaged-or-wrong-what-do-i-do",
+   "href": "/apps/help/articles/1777093351-my-order-arrived-damaged-or-wrong-what-do-i-do",
+   "title": "My order arrived damaged or wrong — what do I do?",
+   "category": "return-and-exchange",
+   "h1": "My order arrived damaged or wrong — what do I do?",
+   "updated_iso": "2026-04-25T05:02:31Z",
+   "meta": "Updated Apr 25, 2026 · 1 min read",
+   "body_html": "<p>If your tea arrived damaged, contaminated, or you received the wrong product, let us know within <strong>7 days of delivery</strong> and we'll send a replacement.</p>\n<ol>\n<li>\n<p><strong>Email support@pipitea.com within 7 days</strong> with your order number, photos or video of the issue, and a brief description of what's wrong.</p>\n</li>\n<li>\n<p><strong>What counts as damaged, contaminated, or wrong:</strong></p>\n<ul>\n<li>Packaging arrived torn, opened, or leaking, with tea spilled or exposed</li>\n<li>Visible mold, unusual discoloration, or off odor</li>\n<li>Foreign objects inside the tea</li>\n<li>Wrong product inside the package</li>\n<li>Items missing from your order</li>\n</ul>\n</li>\n<li>\n<p><strong>You don't need to return the affected tea.</strong> Once we've confirmed the issue from your photos or video, we'll arrange a replacement shipment at no cost to you.</p>\n</li>\n<li>\n<p><strong>If you simply don't enjoy the taste</strong> or aren't seeing the effects you hoped for, see <a href=\"https://help.pipitea.com/hc/pipi-tea-help-center/articles/1767014385-dissatisfaction-with-a-product-used-items\">Not enjoying your tea?</a> — that's a different process.</p>\n</li>\n</ol>\n<p>Still need help? Email <strong>support@pipitea.com</strong>.</p>\n"
+  },
+  "1767014385-dissatisfaction-with-a-product-used-items": {
+   "slug": "1767014385-dissatisfaction-with-a-product-used-items",
+   "href": "/apps/help/articles/1767014385-dissatisfaction-with-a-product-used-items",
+   "title": "Not enjoying your tea?",
+   "category": "return-and-exchange",
+   "h1": "Not enjoying your tea?",
+   "updated_iso": "2026-04-25T05:02:27Z",
+   "meta": "Updated Apr 25, 2026 · 1 min read",
+   "body_html": "<p>We understand that taste is personal — not every tea is for everyone, and that's completely okay. Since tea is a consumable product, opened packs aren't eligible for a refund — but we'd love to help you find the right way to enjoy it before you give up. Here's what often turns it around:</p>\n<ol>\n<li>\n<p><strong>Try cold brewing.</strong> Steep in cold water for <strong>4–6 hours</strong> in the fridge for a naturally sweeter, smoother flavor. Many customers prefer it this way once they try.</p>\n</li>\n<li>\n<p><strong>Give it 2–4 weeks.</strong> The antioxidants in PiPi Tea build up over <strong>2–4 weeks of consistent daily use</strong> — the noticeable effects often show up later than expected, especially for energy and digestion.</p>\n</li>\n<li>\n<p><strong>Ask us for our free recipe guide.</strong> Email <strong>support@pipitea.com</strong> and we'll send it over with no strings attached — different brewing methods, food pairings, and ways to mix it into smoothies or recipes.</p>\n</li>\n<li>\n<p><strong>Have unopened packs you'd rather return?</strong> If you have any sealed, unopened packs from your order, you can return them within 90 days for a refund. See <a href=\"https://help.pipitea.com/hc/pipi-tea-help-center/articles/1767014489-return-instructions\">How do I return an unopened item?</a>.</p>\n</li>\n</ol>\n<p>Your feedback genuinely helps us improve — we appreciate you sharing it.</p>\n<p>Still need help? Email <strong>support@pipitea.com</strong>.</p>\n"
+  },
+  "1777092404-can-i-cancel-or-change-my-order": {
+   "slug": "1777092404-can-i-cancel-or-change-my-order",
+   "href": "/apps/help/articles/1777092404-can-i-cancel-or-change-my-order",
+   "title": "Can I cancel or change my order?",
+   "category": "orders-shipping",
+   "h1": "Can I cancel or change my order?",
+   "updated_iso": "2026-10-23T15:10:51Z",
+   "meta": "Updated Oct 23, 2026 · 1 min read",
+   "body_html": "<p>Our warehouse uses an automated fulfillment system that moves orders into processing quickly. If you need to cancel or change your order, email us as soon as possible. We’ll do our best to help, but changes or cancellations cannot be guaranteed once an order has entered processing or shipping.</p>\n<p><strong>Request a Change</strong></p>\n<p>Email <a href=\"mailto:support@pipitea.com\">support@pipitea.com</a> as soon as possible with your order number and what you’d like to change, such as canceling the order, updating your shipping address, or changing an item. The sooner you contact us, the better the chance we can make the requested change before processing.</p>\n<p><strong>If Your Order Has Already Shipped</strong></p>\n<p>Once an order has shipped, we cannot cancel or modify it. If you no longer want the order, unopened and unused tea may be eligible for return within <strong>90 days of delivery</strong>. See <a href=\"https://help.pipitea.com/articles/1767014489-return-instructions\"><strong>Return Instructions</strong></a> for the return process.</p>\n<p><strong>Shipping Address Changes</strong></p>\n<p>Please double-check your shipping address before placing your order. If you entered the wrong address, contact us immediately. Once the order has shipped, we cannot guarantee that the address can be changed or the package redirected.</p>\n<p>If an order was shipped to the wrong address because of an error on our end, contact us so we can review the issue and determine the appropriate resolution.</p>\n<p>Still need help? Email <a href=\"mailto:support@pipitea.com\">support@pipitea.com</a>.</p>\n"
+  },
+  "1777091923-what-do-i-do-if-my-order-is-missing": {
+   "slug": "1777091923-what-do-i-do-if-my-order-is-missing",
+   "href": "/apps/help/articles/1777091923-what-do-i-do-if-my-order-is-missing",
+   "title": "What do I do if my order is missing?",
+   "category": "orders-shipping",
+   "h1": "What do I do if my order is missing?",
+   "updated_iso": "2026-10-23T15:11:30Z",
+   "meta": "Updated Oct 23, 2026 · 2 min read",
+   "body_html": "<p>If your order is missing, we're sorry to hear that — let's get it sorted. Please follow these steps:</p>\n<ol>\n<li>\n<p><strong>Check your tracking</strong> to confirm your order isn't still in transit. The tracking link in your shipping confirmation email shows the latest carrier update. Also verify the order was shipped to the correct address.</p>\n</li>\n<li>\n<p><strong>Check around your property and with neighbors.</strong> Couriers sometimes leave parcels in less obvious spots — porches, side gates, mailrooms — or with a neighbor who accepted on your behalf. We recommend waiting <strong>1–2 business days</strong> in case the carrier redelivers.</p>\n</li>\n<li>\n<p><strong>File a claim with the carrier.</strong> If tracking shows delivered but you still can't find your order, contact your local post office or the carrier shown in your tracking info to file a missing-package claim.</p>\n</li>\n<li>\n<p><strong>Email us with the carrier's reply.</strong> Once you've completed steps 1–3, email <strong>support@pipitea.com</strong> with your order number and the carrier's response. This lets us skip those checks and move straight to a resolution.</p>\n</li>\n</ol>\n<p>In most cases, <strong>we'll send a replacement quickly.</strong> If you'd prefer a refund instead, we'll need the carrier claim results first before we can process it.</p>\n<p><strong>If your tracking hasn't updated in 25 days,</strong> the order is considered lost in transit. Email <strong>support@pipitea.com</strong> with your order number and we'll arrange a replacement — no carrier claim needed.</p>\n<p>Still need help? Email <strong>support@pipitea.com</strong>.</p>\n"
+  },
+  "1777092407-do-you-ship-internationally": {
+   "slug": "1777092407-do-you-ship-internationally",
+   "href": "/apps/help/articles/1777092407-do-you-ship-internationally",
+   "title": "Do you ship internationally?",
+   "category": "orders-shipping",
+   "h1": "Do you ship internationally?",
+   "updated_iso": "2026-10-23T15:11:56Z",
+   "meta": "Updated Oct 23, 2026 · 1 min read",
+   "body_html": "<p>Yes — we ship worldwide, with the exception of a few locations with delivery limitations. Here's what to know about international orders:</p>\n<ol>\n<li>\n<p><strong>Verify we ship to your country.</strong> Most international destinations are covered, but a few areas have limitations. If you're not sure, email <strong>support@pipitea.com</strong> before placing your order and we'll confirm.</p>\n</li>\n<li>\n<p><strong>Check expected delivery windows.</strong> International transit times vary by region. See <a href=\"https://help.pipitea.com/hc/pipi-tea-help-center/articles/1777091944-where-s-my-order\">Where's my order?</a> for the full breakdown.</p>\n</li>\n<li>\n<p><strong>Customs and import charges are your responsibility.</strong> Most international orders don't incur customs fees, but in the rare case yours does, those local charges are paid by you — not us. We recommend checking with your local customs authority before ordering if you're unsure.</p>\n</li>\n</ol>\n<p>Still need help? Email <strong>support@pipitea.com</strong>.</p>\n"
+  },
+  "1777093816-where-is-your-tea-sourced-from": {
+   "slug": "1777093816-where-is-your-tea-sourced-from",
+   "href": "/apps/help/articles/1777093816-where-is-your-tea-sourced-from",
+   "title": "Where is your tea sourced from?",
+   "category": "orders-shipping",
+   "h1": "Where is your tea sourced from?",
+   "updated_iso": "2026-10-23T15:12:50Z",
+   "meta": "Updated Oct 23, 2026 · 1 min read",
+   "body_html": "<p>Our tea is grown in the high-altitude tea regions of East Asia and shipped from our fulfillment warehouse in Texas, USA. Here's where each product comes from:</p>\n<ol>\n<li>\n<p><strong>Ruby Oolong</strong> is sourced from the <strong>Pu'er Mountains of Yunnan Province</strong>, where high elevation, untouched soil, and pristine air create ideal growing conditions. Five years of land restoration brought our farms to full USDA Organic certification.</p>\n</li>\n<li>\n<p><strong>Hibiscus</strong> is grown in <strong>Yunnan,</strong> hand-plucked at peak bloom and processed as whole flowers — no dust, no fillers.</p>\n</li>\n<li>\n<p><strong>Ceremonial Matcha</strong> comes from <strong>Henan Province</strong>, where it's first-harvest, shade-grown, and stone-ground using traditional methods.</p>\n</li>\n</ol>\n<p>All three products are USDA Organic, heavy-metal tested, pesticide-free, and produced in FDA-registered facilities.</p>\n<p>Still need help? Email <a href=\"mailto:support@pipitea.com\"><strong>support@pipitea.com</strong></a>.</p>\n"
+  },
+  "1777091944-where-s-my-order": {
+   "slug": "1777091944-where-s-my-order",
+   "href": "/apps/help/articles/1777091944-where-s-my-order",
+   "title": "Where's my order?",
+   "category": "orders-shipping",
+   "h1": "Where's my order?",
+   "updated_iso": "2026-10-23T15:13:40Z",
+   "meta": "Updated Oct 23, 2026 · 1 min read",
+   "body_html": "<p>Once your order ships, you'll get a tracking number by email. <strong>Tracking can take 1–2 days to come online</strong> while the courier scans the parcel — that's normal. Here's how to check on your order:</p>\n<ol>\n<li>\n<p><strong>Track your order</strong> at <a href=\"https://pipitea.com/apps/parcelpanel\">https://pipitea.com/apps/parcelpanel</a> using the tracking number from your shipping confirmation email. The carrier handling your delivery will show up there.</p>\n</li>\n<li>\n<p><strong>Check the timing.</strong> Orders typically ship within <strong>2–4 business days</strong> of being placed (<strong>1–2 days</strong> with Expedited Shipping). After that, standard delivery times are:</p>\n<ul>\n<li>\n<p><strong>USA and Canada:</strong> 2–5 days</p>\n</li>\n<li>\n<p><strong>Australia, NZ and Oceania:</strong> 5–12 days</p>\n</li>\n<li>\n<p><strong>Europe and UK:</strong> 5–12 days</p>\n</li>\n<li>\n<p><strong>Latin America:</strong> 9–26 days</p>\n</li>\n<li>\n<p><strong>Other countries:</strong> 11–30 days</p>\n</li>\n</ul>\n<p>These are estimates and can shift with carrier schedules, weather, or customs processing.</p>\n</li>\n<li>\n<p><strong>If tracking shows your order was delivered but you don't have it,</strong> see <a href=\"https://help.pipitea.com/hc/pipi-tea-help-center/articles/1777091923-what-do-i-do-if-my-order-is-missing\">What do I do if my order is missing?</a></p>\n</li>\n<li>\n<p><strong>If tracking hasn't updated in 25 days,</strong> the order is considered lost in transit. Contact us and we'll arrange a replacement.</p>\n</li>\n</ol>\n<p>Still need help? Email <a href=\"mailto:support@pipitea.com\"><strong>support@pipitea.com</strong></a>.</p>\n"
+  },
+  "1793010941-i-don-t-recognize-a-charge-from-pi_pi-tea": {
+   "slug": "1793010941-i-don-t-recognize-a-charge-from-pi_pi-tea",
+   "href": "/apps/help/articles/1793010941-i-don-t-recognize-a-charge-from-pi_pi-tea",
+   "title": "I don’t recognize a charge from PiPi Tea",
+   "category": "disputes",
+   "h1": "I don’t recognize a charge from PiPi Tea",
+   "updated_iso": "2026-10-26T10:35:41Z",
+   "meta": "Updated Oct 26, 2026 · 1 min read",
+   "body_html": "<p>Check your email for a PiPi Tea order confirmation or a subscription billing reminder.</p>\n<p>Ask anyone in your household who may have ordered.</p>\n<p>Still unsure? Email <a href=\"mailto:support@pipitea.com\">support@pipitea.com</a> with the charge date, the amount, and the last 4 digits of the card. We’ll identify the matching order.</p>\n"
+  },
+  "1793011128-i-think-my-card-was-used-without-my-permission": {
+   "slug": "1793011128-i-think-my-card-was-used-without-my-permission",
+   "href": "/apps/help/articles/1793011128-i-think-my-card-was-used-without-my-permission",
+   "title": "I think my card was used without my permission",
+   "category": "disputes",
+   "h1": "I think my card was used without my permission",
+   "updated_iso": "2026-10-26T10:39:04Z",
+   "meta": "Updated Oct 26, 2026 · 1 min read",
+   "body_html": "<p>Contact your bank or card issuer right away to secure your card.</p>\n<p>Send us the charge details so we can review the order and its shipping details.</p>\n<p>PiPi Tea reviews suspected fraudulent activity. We’ll never ask for your full card number, passwords or verification codes.</p>\n"
+  },
+  "1793011163-should-i-contact-pi_pi-tea-or-my-bank-first": {
+   "slug": "1793011163-should-i-contact-pi_pi-tea-or-my-bank-first",
+   "href": "/apps/help/articles/1793011163-should-i-contact-pi_pi-tea-or-my-bank-first",
+   "title": "Should I contact PiPi Tea or my bank first?",
+   "category": "disputes",
+   "h1": "Should I contact PiPi Tea or my bank first?",
+   "updated_iso": "2026-10-26T10:39:23Z",
+   "meta": "Updated Oct 26, 2026 · 1 min read",
+   "body_html": "<p>We recommend contacting us first. Most billing concerns are resolved faster directly.</p>\n<p>Contacting us doesn’t waive any rights you have with your bank, card issuer or payment provider.</p>\n"
+  },
+  "1793011192-i-was-charged-twice-or-charged-the-wrong-amount": {
+   "slug": "1793011192-i-was-charged-twice-or-charged-the-wrong-amount",
+   "href": "/apps/help/articles/1793011192-i-was-charged-twice-or-charged-the-wrong-amount",
+   "title": "I was charged twice or charged the wrong amount",
+   "category": "disputes",
+   "h1": "I was charged twice or charged the wrong amount",
+   "updated_iso": "2026-10-26T10:39:52Z",
+   "meta": "Updated Oct 26, 2026 · 1 min read",
+   "body_html": "<p>Check whether these are two separate orders, or a subscription renewal plus a one-time purchase.</p>\n<p>Send us both transaction dates and amounts, plus your order number(s). We’ll correct any confirmed billing error.</p>\n<p>Approved corrections go back to your original payment method</p>\n"
+  },
+  "1793011214-5-i-ve-already-opened-a-dispute-or-chargeback-with-my-bank": {
+   "slug": "1793011214-5-i-ve-already-opened-a-dispute-or-chargeback-with-my-bank",
+   "href": "/apps/help/articles/1793011214-5-i-ve-already-opened-a-dispute-or-chargeback-with-my-bank",
+   "title": "I’ve already opened a dispute or chargeback with my bank",
+   "category": "disputes",
+   "h1": "I’ve already opened a dispute or chargeback with my bank",
+   "updated_iso": "2026-10-26T12:03:27Z",
+   "meta": "Updated Oct 26, 2026 · 1 min read",
+   "body_html": "<p>You can continue working with your bank or payment provider directly.</p>\n<p>PiPi Tea may review the order and share relevant information with your bank as part of their process.</p>\n<p>You can still contact us with your order number if you want us to review it too.</p>\n"
+  },
+  "1793011237-6-i-disagree-with-how-my-request-was-resolved": {
+   "slug": "1793011237-6-i-disagree-with-how-my-request-was-resolved",
+   "href": "/apps/help/articles/1793011237-6-i-disagree-with-how-my-request-was-resolved",
+   "title": "I disagree with how my request was resolved",
+   "category": "disputes",
+   "h1": "I disagree with how my request was resolved",
+   "updated_iso": "2026-10-26T12:03:38Z",
+   "meta": "Updated Oct 26, 2026 · 1 min read",
+   "body_html": "<p>Each request is reviewed individually. Buyer Protection doesn’t guarantee a specific outcome.</p>\n<p>Reply to your existing ticket with any new details, photos or documents.</p>\n<p>We review exceptional circumstances case by case. An exception in one case doesn’t apply automatically to another.</p>\n"
+  },
+  "1793011260-my-bank-dispute-was-closed-can-pi_pi-tea-still-help": {
+   "slug": "1793011260-my-bank-dispute-was-closed-can-pi_pi-tea-still-help",
+   "href": "/apps/help/articles/1793011260-my-bank-dispute-was-closed-can-pi_pi-tea-still-help",
+   "title": "My bank dispute was closed. Can PiPi Tea still help?",
+   "category": "disputes",
+   "h1": "My bank dispute was closed. Can PiPi Tea still help?",
+   "updated_iso": "2026-10-26T10:41:00Z",
+   "meta": "Updated Oct 26, 2026 · 1 min read",
+   "body_html": "<p>Yes, contact us with your order number and a summary of the outcome. We’ll review what options are still available.</p>\n<p>Requests after the 90-day Buyer Protection period are reviewed at PiPi Tea’s discretion.</p>\n"
+  },
+  "1792767833-what-is-pi_pi-tea": {
+   "slug": "1792767833-what-is-pi_pi-tea",
+   "href": "/apps/help/articles/1792767833-what-is-pi_pi-tea",
+   "title": "What is PiPi Tea?",
+   "category": "frequently-asked-questions",
+   "h1": "What is PiPi Tea?",
+   "updated_iso": "2026-10-23T15:04:06Z",
+   "meta": "Updated Oct 23, 2026 · 1 min read",
+   "body_html": "<p><span>We offer carefully sourced teas to enjoy as part of your daily routine.</span></p>\n"
+  },
+  "1792767885-what-types-of-tea-do-you-offer": {
+   "slug": "1792767885-what-types-of-tea-do-you-offer",
+   "href": "/apps/help/articles/1792767885-what-types-of-tea-do-you-offer",
+   "title": "What types of tea do you offer?",
+   "category": "frequently-asked-questions",
+   "h1": "What types of tea do you offer?",
+   "updated_iso": "2026-10-23T15:04:46Z",
+   "meta": "Updated Oct 23, 2026 · 1 min read",
+   "body_html": "<p><span>Our lineup can include Oolong, Hibiscus, and Matcha, depending on availability. Check the product page for what's currently in stock.</span></p>\n"
+  },
+  "1792767973-does-pi_pi-tea-have-caffeine": {
+   "slug": "1792767973-does-pi_pi-tea-have-caffeine",
+   "href": "/apps/help/articles/1792767973-does-pi_pi-tea-have-caffeine",
+   "title": "Does PiPi Tea have caffeine?",
+   "category": "frequently-asked-questions",
+   "h1": "Does PiPi Tea have caffeine?",
+   "updated_iso": "2026-10-23T15:06:14Z",
+   "meta": "Updated Oct 23, 2026 · 1 min read",
+   "body_html": "<p><span>It depends on the tea! Hibiscus is naturally caffeine-free, while Oolong and Matcha naturally contain caffeine. Check the product page for specifics.</span></p>\n"
+  },
+  "1792768028-how-do-i-prepare-my-tea": {
+   "slug": "1792768028-how-do-i-prepare-my-tea",
+   "href": "/apps/help/articles/1792768028-how-do-i-prepare-my-tea",
+   "title": "How do I prepare my tea?",
+   "category": "frequently-asked-questions",
+   "h1": "How do I prepare my tea?",
+   "updated_iso": "2026-10-23T15:07:16Z",
+   "meta": "Updated Oct 23, 2026 · 1 min read",
+   "body_html": "<p><span>Brewing instructions come with your tea and are also listed on the product page — just follow along for the best cup.</span></p>\n"
+  }
+ }
+}
