@@ -1,6 +1,6 @@
 # PiPi Tea Help Center (static site)
 
-A mobile-friendly copy of the PiPi Tea Help Center that runs on GitHub Pages. It uses the PiPi Tea plum, lilac and cream palette and the cream logo, with a layout based on the Resilia contact page: big search hero, topic cards, popular questions, then a "reach out" section (Email us, Live chat, Call us) that repeats on every page.
+A mobile-friendly copy of the PiPi Tea Help Center that runs on GitHub Pages. It uses the PiPi Tea plum, lilac and cream palette and the cream logo, with a layout based on the Resilia contact page: big search hero, topic cards, popular questions, then a "reach out" section (Live chat, Contact form, Email us, Call us) that repeats on every page.
 
 It has 5 topics and 22 articles, with search that runs in the browser. No server, no build step needed to publish.
 
@@ -15,7 +15,7 @@ Note: GitHub Pages on a private repo needs a paid GitHub plan. On a free plan th
 
 ## Show the support email in the Email us card
 
-"Email us" is on every page. Until you set an address it shows an "Email us" button that opens the contact page on pipitea.com. To show your support address and "Available 24/7" instead, open `assets/js/config.js` on GitHub (pencil icon), put the address between the quotes after `supportEmail:`, and commit. The address becomes a link that opens the visitor's email app. No rebuild needed.
+The "Reach out" section on every page has four cards: Live chat, Contact form, Email us and Call us. The Email us card shows your support address and "Available 24/7". The address is a setting, so it is not in the page files: open `assets/js/config.js` on GitHub (pencil icon), put the address between the quotes after `supportEmail:`, and commit. No rebuild needed. Visitors can click it to open their email app.
 
 ## Search engines
 
@@ -24,7 +24,7 @@ The site is set to **noindex** by default, because it repeats content from `pipi
 ## Change the look
 
 - Colors, fonts, corner radius and page width are in the block at the top of `assets/css/styles.css`.
-- The logo and topic images are in `assets/img/`. The home page photo is `assets/img/photos/hero-steam.webp`.
+- The logo and topic images are in `assets/img/`. The home page photo is `assets/img/hero-steam.webp`.
 - Copy that isn't an article (hero text, contact cards, footer links) is in `tools/build.py`. Edit it, then run `python tools/build.py`.
 
 ## Refresh the articles from the live help center

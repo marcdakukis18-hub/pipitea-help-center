@@ -59,6 +59,7 @@ def icon(path, size=22):
 ICON_SEARCH = icon('<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>', 22)
 ICON_CHAT = icon('<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/>')
 ICON_PHONE = icon('<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>')
+ICON_FORM = icon('<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/>')
 ICON_MAIL = icon('<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>')
 ICON_BOX = icon('<path d="M3 7.5L12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5l9 4.5 9-4.5M12 12v9"/>')
 ICON_CHEV = icon('<path d="M9 6l6 6-6 6"/>', 20)
@@ -205,21 +206,25 @@ def reach_section():
       <p>Pick whichever is easiest. We&rsquo;ll take it from there.</p>
     </div>
     <div class="reach">
-      <div class="card card-email">
-        <div class="card-head"><span class="tile">{ICON_MAIL}</span><h3>Email us</h3></div>
-        <p class="email-info" data-email-info hidden><a class="email-link" data-email-link></a><span class="email-hours">Available 24/7</span></p>
-        <a class="btn btn--block btn--ghost" href="{CONTACT_PAGE}" data-email-fallback>Email us</a>
-      </div>
       <div class="card">
         <div class="card-head"><span class="tile">{ICON_CHAT}</span><h3>Live chat</h3></div>
         <p class="card-text">Chat with our team online.</p>
-        <p class="hours">Mon&ndash;Fri, 8:00 AM&ndash;5:00 PM ET</p>
+        <p class="hours">Mon&ndash;Fri, <span class="nw">8:00 AM&ndash;5:00 PM ET</span></p>
         <a class="btn btn--block" href="{CHAT_URL}">Start live chat</a>
+      </div>
+      <div class="card">
+        <div class="card-head"><span class="tile">{ICON_FORM}</span><h3>Contact form</h3></div>
+        <p class="card-text">Send us a message.</p>
+        <a class="btn btn--block" href="{CONTACT_PAGE}">Open form</a>
+      </div>
+      <div class="card card-email">
+        <div class="card-head"><span class="tile">{ICON_MAIL}</span><h3>Email us</h3></div>
+        <p class="email-info"><a class="email-link" data-email-link hidden></a><span class="email-hours">Available 24/7</span></p>
       </div>
       <div class="card aside-call">
         <div class="card-head"><span class="tile">{ICON_PHONE}</span><h3>Call us</h3></div>
         <p class="card-text">Talk to a person on the phone.</p>
-        <p class="hours">Mon&ndash;Sat, 8:00 AM&ndash;8:00 PM ET</p>
+        <p class="hours">Mon&ndash;Sat, <span class="nw">8:00 AM&ndash;8:00 PM ET</span></p>
         <a class="btn btn--block btn--cream" href="tel:{PHONE_TEL}">{PHONE_TEXT}</a>
       </div>
     </div>
@@ -304,7 +309,7 @@ def build_home(noindex):
     chips_html = "".join(f'<li><a class="chip" href="{h}">{esc(t)}</a></li>' for t, h in chips)
 
     body = f'''<section class="hero" aria-labelledby="hero-h">
-  <div class="hero-deco" aria-hidden="true"><div class="hero-photo"><img src="assets/img/photos/hero-steam.webp" alt="" width="528" height="900" decoding="async"></div></div>
+  <div class="hero-deco" aria-hidden="true"><div class="hero-photo"><img src="assets/img/hero-steam.webp" alt="" width="528" height="900" decoding="async"></div></div>
   <div class="wrap">
     <h1 id="hero-h">Got questions? We&rsquo;ve got answers.</h1>
     <p class="hero-sub">Search the help center, or reach our team directly.</p>

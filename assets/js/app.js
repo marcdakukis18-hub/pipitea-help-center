@@ -146,16 +146,14 @@
     });
   }
 
-  // The Email us card shows the support address (and "Available 24/7") once one is set in config.js.
-  // Until then it shows an "Email us" button that opens the contact page on pipitea.com.
+  // The Email us card shows the support address once one is set in config.js.
   function initEmailSlots() {
     if (!SUPPORT_EMAIL) return;
     document.querySelectorAll("[data-email-link]").forEach(function (el) {
       el.href = "mailto:" + SUPPORT_EMAIL;
       el.textContent = SUPPORT_EMAIL;
+      el.hidden = false;
     });
-    document.querySelectorAll("[data-email-info]").forEach(function (el) { el.hidden = false; });
-    document.querySelectorAll("[data-email-fallback]").forEach(function (el) { el.hidden = true; });
   }
 
   initEmailSlots();

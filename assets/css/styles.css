@@ -177,18 +177,22 @@ ul, ol { margin: 0; padding: 0; }
 .track-link { display: flex; align-items: center; justify-content: center; min-height: 44px; text-align: center; color: var(--plum); font-weight: 500; text-underline-offset: 3px; }
 
 /* reach out */
-.reach { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: stretch; }
+.reach { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
 .reach .card { display: flex; flex-direction: column; }
 .reach .card .btn { margin-top: auto; }
+.reach .card { padding: clamp(22px, 2.2vw, 26px); }
+.reach .hours { font-size: 0.875rem; }
+.nw { white-space: nowrap; }
+.reach .card-head { flex-direction: column; align-items: flex-start; gap: 12px; margin-bottom: 14px; }
+.reach .card-head h3 { font-size: 1.375rem; }
 .card { background: var(--white); border: 1px solid var(--lilac-line); border-radius: var(--radius-card); padding: clamp(22px, 3.4vw, 32px); }
 .card-head { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
 .card-head h3 { font-size: clamp(1.375rem, 2.4vw, 1.625rem); }
 .card-text { margin-bottom: 20px; color: var(--muted); }
 .card-form .card-text { margin-bottom: 22px; }
 .email-info { display: flex; flex-direction: column; gap: 4px; margin: 0; }
-.email-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--plum); font-size: 1.125rem; font-weight: 600; text-underline-offset: 4px; overflow-wrap: anywhere; }
+.email-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--plum); font-size: 1rem; font-weight: 600; text-underline-offset: 4px; overflow-wrap: anywhere; }
 .email-hours { color: var(--muted); font-size: 0.9375rem; }
-.reach .card-email .btn { margin-top: 14px; }
 .hours { margin: -8px 0 20px; color: var(--muted); font-size: 0.9375rem; }
 .aside-call { background: var(--plum); border-color: var(--plum); color: var(--cream); }
 .aside-call h3 { color: var(--cream); }
@@ -277,7 +281,6 @@ ul, ol { margin: 0; padding: 0; }
   .topics > li:nth-child(n+4) { grid-column: span 3; }
 }
 @media (max-width: 899px) {
-  .reach { grid-template-columns: minmax(0, 1fr); }
   .track { grid-template-columns: minmax(0, 1fr); }
   .site-footer .grid { grid-template-columns: 1fr 1fr; }
   .site-footer .grid > :first-child { grid-column: 1 / -1; }
@@ -325,4 +328,13 @@ ul, ol { margin: 0; padding: 0; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
+}
+
+/* contact cards: 4 across, 2 x 2 on tablets, 1 column on phones */
+@media (max-width: 1099px) {
+  .reach { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 639px) {
+  .reach { grid-template-columns: minmax(0, 1fr); }
+  .reach .card-head { flex-direction: row; align-items: center; gap: 14px; margin-bottom: 10px; }
 }
