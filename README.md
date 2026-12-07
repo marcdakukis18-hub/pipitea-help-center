@@ -1,6 +1,6 @@
 # PiPi Tea Help Center (static site)
 
-A mobile-friendly copy of the PiPi Tea Help Center that runs on GitHub Pages. It uses the PiPi Tea plum, lilac and cream palette and the cream logo, with a layout based on the Resilia contact page: big search hero, topic cards, popular questions, then a "reach out" section.
+A mobile-friendly copy of the PiPi Tea Help Center that runs on GitHub Pages. It uses the PiPi Tea plum, lilac and cream palette and the cream logo, with a layout based on the Resilia contact page: big search hero, topic cards, popular questions, then a "reach out" section (Email us, Live chat, Call us) that repeats on every page.
 
 It has 5 topics and 22 articles, with search that runs in the browser. No server, no build step needed to publish.
 
@@ -13,14 +13,9 @@ It has 5 topics and 22 articles, with search that runs in the browser. No server
 
 Note: GitHub Pages on a private repo needs a paid GitHub plan. On a free plan the repo has to be public for Pages to work.
 
-## Set the support email (one line)
+## Show the support email in the Email us card
 
-Open `assets/js/config.js` on GitHub (pencil icon), put your support address between the quotes after `supportEmail:`, and commit.
-
-- Empty (default): the "Send a message" card links to your contact page on pipitea.com, and the email links stay hidden.
-- Filled in: the card becomes a form that opens the visitor's email app with the message ready to send, and "Email us" links appear.
-
-There is no server, so the form can't send mail by itself. It uses the visitor's email app.
+"Email us" is on every page. Until you set an address it shows an "Email us" button that opens the contact page on pipitea.com. To show your support address and "Available 24/7" instead, open `assets/js/config.js` on GitHub (pencil icon), put the address between the quotes after `supportEmail:`, and commit. The address becomes a link that opens the visitor's email app. No rebuild needed.
 
 ## Search engines
 
@@ -29,7 +24,7 @@ The site is set to **noindex** by default, because it repeats content from `pipi
 ## Change the look
 
 - Colors, fonts, corner radius and page width are in the block at the top of `assets/css/styles.css`.
-- The logo and topic images are in `assets/img/`.
+- The logo and topic images are in `assets/img/`. The home page photo is `assets/img/photos/hero-steam.webp`.
 - Copy that isn't an article (hero text, contact cards, footer links) is in `tools/build.py`. Edit it, then run `python tools/build.py`.
 
 ## Refresh the articles from the live help center
@@ -59,8 +54,8 @@ categories/           one page per topic
 articles/             one page per article
 search-index.json     what the search box reads
 assets/css/styles.css all styling (brand tokens at the top)
-assets/js/app.js      search and contact form
+assets/js/app.js      search and the Email us card
 assets/js/config.js   site settings (support email)
-assets/img/           logo, icons, topic images
+assets/img/           logo, icons, topic images, home page photo
 tools/                crawl.py, build.py, data.json
 ```
