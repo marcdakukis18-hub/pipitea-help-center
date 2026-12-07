@@ -304,7 +304,7 @@ def build_home(noindex):
     chips_html = "".join(f'<li><a class="chip" href="{h}">{esc(t)}</a></li>' for t, h in chips)
 
     body = f'''<section class="hero" aria-labelledby="hero-h">
-  <div class="hero-deco" aria-hidden="true"><div class="hero-photo"><img src="assets/img/photos/hero-steam.webp" alt="" width="528" height="900" decoding="async"></div></div>
+  <div class="hero-deco" aria-hidden="true"><div class="hero-photo"><img src="assets/img/hero-steam.webp" alt="" width="528" height="900" decoding="async"></div></div>
   <div class="wrap">
     <h1 id="hero-h">Got questions? We&rsquo;ve got answers.</h1>
     <p class="hero-sub">Search the help center, or reach our team directly.</p>

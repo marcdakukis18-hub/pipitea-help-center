@@ -24,7 +24,7 @@ The site is set to **noindex** by default, because it repeats content from `pipi
 ## Change the look
 
 - Colors, fonts, corner radius and page width are in the block at the top of `assets/css/styles.css`.
-- The logo and topic images are in `assets/img/`. The home page photo is `assets/img/photos/hero-steam.webp`.
+- The logo and topic images are in `assets/img/`. The home page photo is `assets/img/hero-steam.webp`.
 - Copy that isn't an article (hero text, contact cards, footer links) is in `tools/build.py`. Edit it, then run `python tools/build.py`.
 
 ## Refresh the articles from the live help center
