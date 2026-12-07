@@ -146,43 +146,18 @@
     });
   }
 
-  function initMailForm(form) {
-    var statusEl = form.querySelector(".form-status");
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-      if (!form.reportValidity()) return;
-      var f = form.elements;
-      var name = f.name.value.trim(), email = f.email.value.trim();
-      var order = f.order.value.trim(), topic = f.topic.value, msg = f.message.value.trim();
-      var subject = "Help center: " + topic + (order ? " (order " + order + ")" : "");
-      var lines = [msg, "", "---", "Name: " + name, "Email: " + email];
-      if (order) lines.push("Order number: " + order);
-      lines.push("Topic: " + topic);
-      var href = "mailto:" + SUPPORT_EMAIL + "?subject=" + encodeURIComponent(subject) +
-                 "&body=" + encodeURIComponent(lines.join("\r\n"));
-      if (statusEl) {
-        statusEl.hidden = false;
-        statusEl.textContent = "Your email app should open with this message ready to send. If it doesn’t, email " + SUPPORT_EMAIL + " directly.";
-      }
-      window.location.href = href;
-    });
-  }
-
-  // Email-only pieces stay hidden until a support address is set in config.js.
+  // The Email us card shows the support address (and "Available 24/7") once one is set in config.js.
+  // Until then it shows an "Email us" button that opens the contact page on pipitea.com.
   function initEmailSlots() {
-    document.querySelectorAll("[data-support-email]").forEach(function (el) {
-      if (!SUPPORT_EMAIL) return;
-      if (el.tagName === "A") el.href = "mailto:" + SUPPORT_EMAIL;
-      var t = el.querySelector("[data-email-text]");
-      if (t) t.textContent = SUPPORT_EMAIL;
-      el.hidden = false;
+    if (!SUPPORT_EMAIL) return;
+    document.querySelectorAll("[data-email-link]").forEach(function (el) {
+      el.href = "mailto:" + SUPPORT_EMAIL;
+      el.textContent = SUPPORT_EMAIL;
     });
-    document.querySelectorAll("[data-mailto-form]").forEach(function (f) { f.hidden = !SUPPORT_EMAIL; });
-    document.querySelectorAll("[data-contact-fallback]").forEach(function (f) { f.hidden = !!SUPPORT_EMAIL; });
-    document.querySelectorAll(".reach").forEach(function (r) { r.classList.toggle("reach--simple", !SUPPORT_EMAIL); });
+    document.querySelectorAll("[data-email-info]").forEach(function (el) { el.hidden = false; });
+    document.querySelectorAll("[data-email-fallback]").forEach(function (el) { el.hidden = true; });
   }
 
   initEmailSlots();
   document.querySelectorAll("[data-search]").forEach(initSearch);
-  document.querySelectorAll("[data-mailto-form]").forEach(initMailForm);
 })();

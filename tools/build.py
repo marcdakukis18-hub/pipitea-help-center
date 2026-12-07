@@ -63,19 +63,6 @@ ICON_MAIL = icon('<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7
 ICON_BOX = icon('<path d="M3 7.5L12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5l9 4.5 9-4.5M12 12v9"/>')
 ICON_CHEV = icon('<path d="M9 6l6 6-6 6"/>', 20)
 
-CUP_SVG = (
-    '<svg class="hero-cup" viewBox="0 0 460 460" fill="none" stroke="#F3E9D2" stroke-linecap="round" aria-hidden="true" focusable="false">'
-    '<circle cx="230" cy="230" r="215" stroke-width="2" stroke-opacity=".5"/>'
-    '<circle cx="230" cy="230" r="182" stroke-width="1.5" stroke-opacity=".3"/>'
-    '<path d="M358 202h40a28 28 0 0 1 0 56h-40" stroke-width="2.5" stroke-opacity=".7"/>'
-    '<circle cx="230" cy="230" r="130" stroke-width="2.5" stroke-opacity=".7"/>'
-    '<circle cx="230" cy="230" r="114" stroke-width="1.5" stroke-opacity=".4"/>'
-    '<circle cx="230" cy="230" r="100" fill="#F3E9D2" fill-opacity=".1" stroke-width="1.5" stroke-opacity=".35"/>'
-    '<path d="M168 226a66 66 0 0 1 52-52M176 262a58 58 0 0 0 40 34" stroke-width="2" stroke-opacity=".4"/>'
-    '</svg>'
-)
-
-
 # ------------------------------------------------------------------ helpers
 def cat_name(slug):
     return CATS[slug]["name"]
@@ -143,6 +130,11 @@ def clean_body(slug, html):
     for p_ in soup.find_all("p"):
         if not p_.get_text(strip=True) and not p_.find("img"):
             p_.decompose()
+    # a paragraph that is only bold text is a sub-heading in the source articles
+    for p_ in soup.find_all("p"):
+        kids = p_.find_all(True, recursive=False)
+        if len(kids) == 1 and kids[0].name == "strong" and kids[0].get_text(strip=True) == p_.get_text(strip=True):
+            p_["class"] = "sub"
     return str(soup)
 
 
@@ -203,17 +195,36 @@ def search_form(sid="site-search"):
       </form>'''
 
 
-def contact_strip(root):
-    return f'''<aside class="cta" aria-labelledby="cta-h">
-      <h2 id="cta-h">Still need help?</h2>
-      <p>Our team is happy to help with anything this page didn&rsquo;t answer.</p>
-      <div class="cta-actions">
-        <a class="btn btn--cream" href="{root}index.html#contact">Send a message</a>
-        <a class="btn btn--ghost-cream" href="{CHAT_URL}">Live chat</a>
-        <a class="btn btn--ghost-cream" href="tel:{PHONE_TEL}">Call {PHONE_TEXT}</a>
-        <a class="btn btn--ghost-cream" data-support-email hidden>Email us</a>
+def reach_section():
+    """The same contact block on every page: Email us, Live chat, Call us."""
+    return f'''<section class="section" id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="label">Contact us</p>
+      <h2 id="contact-h">Still need help? Reach out.</h2>
+      <p>Pick whichever is easiest. We&rsquo;ll take it from there.</p>
+    </div>
+    <div class="reach">
+      <div class="card card-email">
+        <div class="card-head"><span class="tile">{ICON_MAIL}</span><h3>Email us</h3></div>
+        <p class="email-info" data-email-info hidden><a class="email-link" data-email-link></a><span class="email-hours">Available 24/7</span></p>
+        <a class="btn btn--block btn--ghost" href="{CONTACT_PAGE}" data-email-fallback>Email us</a>
       </div>
-    </aside>'''
+      <div class="card">
+        <div class="card-head"><span class="tile">{ICON_CHAT}</span><h3>Live chat</h3></div>
+        <p class="card-text">Chat with our team online.</p>
+        <p class="hours">Mon&ndash;Fri, 8:00 AM&ndash;5:00 PM ET</p>
+        <a class="btn btn--block" href="{CHAT_URL}">Start live chat</a>
+      </div>
+      <div class="card aside-call">
+        <div class="card-head"><span class="tile">{ICON_PHONE}</span><h3>Call us</h3></div>
+        <p class="card-text">Talk to a person on the phone.</p>
+        <p class="hours">Mon&ndash;Sat, 8:00 AM&ndash;8:00 PM ET</p>
+        <a class="btn btn--block btn--cream" href="tel:{PHONE_TEL}">{PHONE_TEXT}</a>
+      </div>
+    </div>
+  </div>
+</section>'''
 
 
 def page(*, title, desc, root, body, noindex, head_extra="", body_class=""):
@@ -285,18 +296,15 @@ def build_home(noindex):
         )
 
     where = "1777091944-where-s-my-order"
-    cancel = "1767014787-subscription-policy-cancellation-refund-eligibility"
-    ret = "1767014489-return-instructions"
     chips = [
         ("Track my order", "#track"),
         ("Contact us", "#contact"),
-        ("Cancel or pause a subscription", art_url(cancel, root)),
-        ("Return an item", art_url(ret, root)),
+        ("FAQs", cat_url("frequently-asked-questions", root)),
     ]
     chips_html = "".join(f'<li><a class="chip" href="{h}">{esc(t)}</a></li>' for t, h in chips)
 
     body = f'''<section class="hero" aria-labelledby="hero-h">
-  <div class="hero-deco" aria-hidden="true">{CUP_SVG}</div>
+  <div class="hero-deco" aria-hidden="true"><div class="hero-photo"><img src="assets/img/photos/hero-steam.webp" alt="" width="528" height="900" decoding="async"></div></div>
   <div class="wrap">
     <h1 id="hero-h">Got questions? We&rsquo;ve got answers.</h1>
     <p class="hero-sub">Search the help center, or reach our team directly.</p>
@@ -336,61 +344,7 @@ def build_home(noindex):
   </div>
 </section>
 
-<section class="section" id="contact" aria-labelledby="contact-h">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="label">Contact us</p>
-      <h2 id="contact-h">Still need help? Reach out.</h2>
-      <p>Pick whichever is easiest. We&rsquo;ll take it from there.</p>
-    </div>
-    <div class="reach reach--simple">
-      <div class="card" data-contact-fallback>
-        <div class="card-head"><span class="tile">{ICON_MAIL}</span><h3>Send a message</h3></div>
-        <p class="card-text">Tell us what&rsquo;s going on and we&rsquo;ll get back to you by email.</p>
-        <p class="hours">Opens the contact page on pipitea.com</p>
-        <a class="btn btn--block" href="{CONTACT_PAGE}">Open the contact form</a>
-      </div>
-      <form class="card card-form" data-mailto-form hidden>
-        <div class="card-head"><span class="tile">{ICON_MAIL}</span><h3>Send a message</h3></div>
-        <p class="card-text">Tell us what&rsquo;s going on and we&rsquo;ll get back to you by email.</p>
-        <div class="field-row">
-          <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
-          <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required></div>
-        </div>
-        <div class="field-row">
-          <div class="field"><label for="f-order">Order number (optional)</label><input id="f-order" name="order" type="text" autocomplete="off"></div>
-          <div class="field"><label for="f-topic">Topic</label>
-            <select id="f-topic" name="topic" required>
-              <option>Order or shipping</option>
-              <option>Subscription</option>
-              <option>Return or exchange</option>
-              <option>Charge or dispute</option>
-              <option>Something else</option>
-            </select></div>
-        </div>
-        <div class="field"><label for="f-message">How can we help?</label><textarea id="f-message" name="message" rows="5" required></textarea></div>
-        <button class="btn btn--block" type="submit">Send message</button>
-        <p class="form-status" role="status" hidden></p>
-        <p class="form-note">This opens your email app with your message ready to send. Prefer a web form? Use our <a href="{CONTACT_PAGE}">contact page</a>.</p>
-      </form>
-      <div class="reach-aside">
-        <div class="card">
-          <div class="card-head"><span class="tile">{ICON_CHAT}</span><h3>Live chat</h3></div>
-          <p class="card-text">Chat with our team online.</p>
-          <p class="hours">Mon&ndash;Fri, 8:00 AM&ndash;5:00 PM ET</p>
-          <a class="btn btn--block" href="{CHAT_URL}">Start live chat</a>
-        </div>
-        <div class="card aside-call">
-          <div class="card-head"><span class="tile">{ICON_PHONE}</span><h3>Call us</h3></div>
-          <p class="card-text">Talk to a person on the phone.</p>
-          <p class="hours">Mon&ndash;Sat, 8:00 AM&ndash;8:00 PM ET</p>
-          <a class="btn btn--block btn--cream" href="tel:{PHONE_TEL}">{PHONE_TEXT}</a>
-          <a class="alt" data-support-email hidden>Email <span data-email-text></span> any time</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>'''
+{reach_section()}'''
     return page(
         title="PiPi Tea Help Center",
         desc="Find answers about PiPi Tea orders, subscriptions, returns and disputes, or contact our team.",
@@ -419,9 +373,9 @@ def build_category(slug, noindex):
 <section class="section">
   <div class="wrap">
     <ul class="list related">{"".join(items)}</ul>
-    {contact_strip(root)}
   </div>
-</section>'''
+</section>
+{reach_section()}'''
     return page(
         title=f"{c['name']} | PiPi Tea Help Center",
         desc=f"PiPi Tea help articles about {c['name']}.",
@@ -458,9 +412,9 @@ def build_article(slug, noindex):
 {body_html}
     </div></article>
     {rel_html}
-    {contact_strip(root)}
   </div>
-</section>'''
+</section>
+{reach_section()}'''
     text = plain(a["body_html"])
     desc = (text[:150].rsplit(" ", 1)[0] + "…") if len(text) > 150 else text
     return page(title=f"{a['h1']} | PiPi Tea Help Center", desc=desc or a["h1"], root=root, body=body, noindex=noindex)
@@ -483,7 +437,8 @@ def build_404(base):
     ''' + search_form() + '''
     <p class="back-link"><a class="btn btn--cream" href="index.html">Back to the help center</a></p>
   </div>
-</section>'''
+</section>
+''' + reach_section()
     return page(title="Page not found | PiPi Tea Help Center", desc="Page not found.", root=root,
                 body=body, noindex=True, head_extra=base_tag)
 
